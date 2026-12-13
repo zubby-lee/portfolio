@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Replaces tailwind.config in the CDN version (Tailwind v4 uses CSS-first config). */
+@theme {
+  --color-accent: #00aaff;
+  --color-accent-dark: #0079ad;
+  --color-accent-hover: #008ecc;
+  --color-navbg: #141414;
+  --color-body: #cccccc;
+  --color-about: #111111;
+  --color-skillsbg: #474957;
+  --color-skillcard: #3a3a3a;
+  --color-skillcardhover: #222222;
+  --color-projectsbg: #565d66;
+  --color-projectcard: #444653;
+  --color-projectcardhover: #373a46;
+  --color-btn-primary: #2563eb;
+  --color-btn-secondary: #1f2937;
+
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-body leading-relaxed text-white;
+}
