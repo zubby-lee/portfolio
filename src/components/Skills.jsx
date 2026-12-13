@@ -11,7 +11,7 @@ export default function Skills() {
         {skillGroups.map((group) => (
           <article
             key={group.title}
-            className="group rounded-[10px] bg-skillcard p-6 px-8 transition duration-300 hover:-translate-y-1"
+            className="group rounded-[10px] bg-skillcard p-6 px-8 transition duration-300 hover:-translate-y-2"
           >
             <h3 className="mb-4 font-heading text-white">{group.title}</h3>
             <ul className="list-none">

@@ -2,7 +2,7 @@
 import ebookImg from '../assets/images/ebook.jpg'
 import travelImg from '../assets/images/travel-agency.png'
 import blogImg from '../assets/images/blogg.jpg'
-import havilahImg from '../assets/images/havilah.jpg'
+import dandonImg from '../assets/images/dandon.jpg'
 import podcastVideo from '../assets/videos/business-battles-podcast.mp4'
 import sentimentImg from '../assets/images/sent-anlys.jpg'
 import sentimentPdf from '../assets/documents/Moniepoint_Sentiment_Analysis.pdf'
@@ -44,14 +44,14 @@ export const projects = [
     sourceUrl: 'https://github.com/zubby-lee/mind-velopers-blog.git',
   },
   {
-    title: 'Havilah (in progress)',
-    image: havilahImg,
-    alt: 'Havilah hotel website',
+    title: 'Dandon - Website',
+    image: dandonImg,
+    alt: 'Dandon gadget hub',
     description:
-      'This project is a modern website for a hotel, showcasing their services and offering customers the chance to book rooms, view amenities, and contact the hotel directly.',
-    tech: 'HTML, Tailwind CSS, JavaScript, Node.js',
-    liveUrl: 'https://zubby-lee.github.io/havilah/',
-    sourceUrl: 'https://github.com/zubby-lee/havilah.git',
+      'A modern website for a gadget store, showcasing their products and providing an easy way for customers to browse and purchase items.',
+    tech: 'React, Tailwind CSS, JavaScript, Node.js',
+    liveUrl: 'https://dandon.vercel.app',
+    sourceUrl: 'https://github.com/zubby-lee/dandon.git',
   },
   {
     title: 'Business Battles - Podcast',
